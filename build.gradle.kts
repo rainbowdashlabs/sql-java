@@ -15,7 +15,7 @@ dependencies {
     implementation("org.mariadb.jdbc:mariadb-java-client:3.5.11")
         compileOnly("org.jetbrains", "annotations", "26.1.0")
     implementation("org.xerial", "sqlite-jdbc", "3.54.1.0")
-    implementation("org.postgresql", "postgresql", "42.7.14")
+    implementation("org.postgresql", "postgresql", "42.7.15")
     implementation("com.zaxxer", "HikariCP", "7.1.0")
 
     testImplementation("org.junit.jupiter:junit-jupiter:6.1.3")
